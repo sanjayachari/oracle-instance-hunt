@@ -7,8 +7,8 @@ name: OCI A1 Sniper
 
 on:
   schedule:
-    # Every 15 min. GitHub cron is best-effort and can start a few minutes late.
-    - cron: "*/15 * * * *"
+    # Every 5 hours at :23 (avoids crowded :00 slots). Best-effort timing.
+    - cron: "23 */5 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   snipe:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v7
         with:

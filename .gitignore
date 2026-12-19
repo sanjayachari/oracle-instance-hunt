@@ -5,6 +5,8 @@
 id_rsa*
 id_ed25519*
 oci_api_key*
+oci_ssh*
+oci_nexorizon*
 .oci/
 config
 .env
